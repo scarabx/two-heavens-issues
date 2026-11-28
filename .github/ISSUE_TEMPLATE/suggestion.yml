@@ -1,0 +1,20 @@
+name: Suggestion
+description: An idea for Two Heavens.
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: version
+    attributes:
+      label: Which version of Two Heavens?
+      description: The Minecraft version and mod loader you play Two Heavens on. It is in the jar's file name.
+      options:
+        - Fabric 26.1.2
+    validations:
+      required: false
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What it is and how you imagine it working in game.
+    validations:
+      required: true
